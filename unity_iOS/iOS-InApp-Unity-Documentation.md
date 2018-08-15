@@ -12,6 +12,7 @@ After this simple integration process, StartApp In-App Ads enables you to reap t
 > - To build your app with StartApp SDK you must have XCode 4.4.1+
 > - The code samples in this document can be copy/pasted into your source code
 > - When submitting your application to the App Store,do not forget to update your ["IDFA Settings"](#IDFA) 
+> - Pay attention to step 4, User Consent, which is part of StartApp's guidelines for GDPR
 > - If you have any questions, contact us via [support@startapp.com](mailto:support@startapp.com)
 
 <br></br>
