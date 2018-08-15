@@ -9,7 +9,7 @@
 > **NOTES:**
 > - The code samples in this document can be copy/pasted into your source code
 > - Please notice that steps 1-6 are mandatory
-> - Pay attention to step 5, User Consent, which is part of StartApp's guidelines for GDPR compliance 
+> - Pay attention to step 5, User Consent, which is part of StartApp's guidelines for GDPR 
 > - A basic video tutorial is available <a href="https://www.youtube.com/watch?v=PNpJdfB8mUQ" target="_blank">here</a>
 > - If you have any questions, contact us via [support@startapp.com](mailto:support@startapp.com)
 
