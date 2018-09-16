@@ -1,6 +1,6 @@
 <a name="top" />
 
-**Last SDK Version: 3.8.0**
+**Last SDK Version: 3.9.0**
 
 **For Swift documentation, please [click here](https://github.com/StartApp-SDK/Documentation/wiki/iOS-Swift-InApp-Documentation).**
 
