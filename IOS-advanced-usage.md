@@ -144,7 +144,7 @@ Finally, add the following lines where you want to show the ad
 
 [Back to top](#top)
 
-<a name="ShowVideoInterstitial" />
+<a name="interstitialVideoAdsWithObjects" />
 
 ### Implementing interstitial video ads with objects
 We highly recommend using our Automatic mode, which automatically selects the best Interstitial Ad to display, meaning the type of Ads that will generate the most revenue for you. To add an automatic Interstitial Ad, please refer to [Interstitial Ads](https://github.com/StartApp-SDK/Documentation/wiki/iOS-InApp-Documentation#interstitial-ads). <br><br/>
