@@ -27,6 +27,26 @@ StartAppWrapperiOS.bannerIsVisible();
 ## Customizing your Interstitial Ad
 You can choose to show a specific type of interstitial ad, as well as getting callbacks events, using the ``STAInterstitialProperties`` object.
 
+### Showing Interstitial Video Ad Type
+We highly recommend using our Automatic mode, which automatically selects the best Interstitial Ad to display, meaning the type of Ads that will generate the most revenue for you. To add an automatic Interstitial Ad, please refer to [Showing Interstitial Ads](https://github.com/StartApp-SDK/Documentation/wiki/iOS-InApp-Unity-Documentation#showing-interstitial-ads).<br><br/>
+If you wish to get Video ads only, add the following code to the appropriate place or places in which you would like to show the video ad:
+
+**1.** Load the ad
+```csharp
+ void Start () {
+        #if UNITY_IOS
+        StartAppWrapperiOS.loadVideoAd();
+        #endif    
+    }
+```
+
+**2.** Show the ad
+```csharp
+StartAppWrapperiOS.showAd();
+```
+
+[Back to top](#top)
+
 ### Using Interstitial Callbacks
 Use one of your GameObjects as a delegate to get callbacks from the interstitial ad. Even an empty GameObject you create for this purpose will do.
 
