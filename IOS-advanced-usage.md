@@ -95,7 +95,6 @@ Example:
 
 [Back to top](#top)
 
-
 <a name="UsingInterstitialObjects" />
 
 ## Implementing interstitial ads with objects
@@ -145,10 +144,30 @@ Finally, add the following lines where you want to show the ad
 
 [Back to top](#top)
 
+<a name="ShowVideoInterstitial" />
+
+### Implementing interstitial video ads with objects
+We highly recommend using our Automatic mode, which automatically selects the best Interstitial Ad to display, meaning the type of Ads that will generate the most revenue for you. To add an automatic Interstitial Ad, please refer to [Interstitial Ads](https://github.com/StartApp-SDK/Documentation/wiki/iOS-InApp-Documentation#interstitial-ads). <br><br/>
+If you wish to get Video ads only, add the following code to the appropriate place or places in which you would like to show the video ad:
+
+Example:
+```objectivec
+
+startAppAd = [[STAStartAppAd alloc] init];
+[startAppAd loadVideoAd];
+```
+
+Finally, add the following lines where you want to show the ad
+```objectivec
+[startAppAd showAd];
+```
+
+[Back to top](#top)
+
 
 <a name="UsingInterstitialDelegate" />
 
-### Using Interstitial delegates
+### Using interstitial delegates
 Set your view controller as a delegate so it is able to receive callbacks from the interstitial ad.
 
 1. Add the STADelegateProtocol to the header file
@@ -176,7 +195,7 @@ Set your view controller as a delegate so it is able to receive callbacks from t
 
 <a name="CustomizingSplashScreen" />
 
-## Customizing your Splash Screen
+## Customizing your splash screen
 You can customize the appearance of your splash screen using the ``STASplashPreferences`` object, as describes below. In order to use splash preferences, use the ``showSplashAdWithPreferences`` method when initializing the splash screen in your _AppDelegate_ class.
 
 For example - using splash preferences to choose template mode:
