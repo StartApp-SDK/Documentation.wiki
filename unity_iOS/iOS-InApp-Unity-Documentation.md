@@ -1,5 +1,8 @@
 <a name="top" />
 
+**We’ve Moved**<br></br>
+All StartApp Integration Documentation is now available in our [help center](https://support.startapp.com/hc/en-us/categories/115000508293-SDK). <br></br>
+
 **Last SDK Version: 3.9.0**
 
 This document describes the basic procedure for integrating StartApp In-App Ads into your Unity applications for iOS. <br></br>
