@@ -1,8 +1,10 @@
 <a name="top" />
 
+**We’ve Moved!**<br></br>
+All StartApp Integration Documentation is now available in our [help center](https://support.startapp.com/hc/en-us/categories/115000508293-SDK). <br></br><br></br>
 **Latest version: 3.10.0**
 
-<img src="./unity/images/unity-android-intro.png" width="640px" /><br></br>
+<img src="./unity/images/unity-android-intro.png" width="640px" />
 
 > **NOTES:**
 > - The code samples in this document can be copy/pasted into your source code
