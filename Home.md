@@ -1,8 +1,7 @@
-Welcome to StartApp SDK Documentation Center.
+**We’ve Moved!**<br></br>
+All StartApp Integration Documentation is now available in our [knowledge Base](https://support.startapp.com/hc/en-us/categories/115000508293-SDK).
+<br></br>
 
-This wiki is the main source of documentation for developers working with StartApp SDK. If this is your first time hearing about StartApp, we recommend starting with the [StartApp website](http://startapp.com/).
-
-## Quick navigation
 
 | Android |  iOS | Support                       
 |---|---|---
