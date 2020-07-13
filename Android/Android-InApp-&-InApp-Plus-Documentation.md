@@ -1,2 +1,4 @@
 <a name="top" />
-This page has been removed. Please find the updated documentation [here](Android-InApp-Documentation).
+
+**We’ve Moved!**<br></br>
+All StartApp Integration Documentation is now available in our [help center](https://support.startapp.com/hc/en-us/categories/115000508293-SDK). <br></br><br></br>
