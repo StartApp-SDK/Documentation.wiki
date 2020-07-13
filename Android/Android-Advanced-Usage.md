@@ -1,5 +1,4 @@
 <a name="top" />
 
 **We’ve Moved!**<br></br>
-**Please visit our [Knowledge Base - Technical Documentation](https://support.startapp.com/hc/en-us/categories/115000508293-SDK) for all StartApp's integration instructions.**
-<br></br>
+All StartApp Integration Documentation is now available in our [help center](https://support.startapp.com/hc/en-us/categories/115000508293-SDK). <br></br><br></br>
